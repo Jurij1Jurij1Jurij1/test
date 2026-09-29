@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>Matematična igra</title>
+</head>
+<body style="background-color:lightblue">
+<h1>Matematična igra</h1>
+<p>Ob dnevu matematike sva <a href="https://draft.blogger.com/profile/01780936609341303805">Vid Prejac</a> in <a href="https://draft.blogger.com/profile/07384083328394479711">Jurij Černetič</a> pripravila računalniško igro.</p>
+<button onclick="igra_mesana()">Igraj igro!</button>
+<p>Poglejte tudi: <a href="https://18aosab.blogspot.com">Razredna spletna stran</a><br><a href="https://treved.pages.dev">Treved - Uradna spletna stran</a></p>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_DpX6r39MNA7XXc1uAoPzKYUsazzxdps9QKRj_XLH_DTLz-wSxVfM8v-Fi0G-4DtycH3Un-D5m8OPwe8VLyLpBjad5gt2VkV9O4uJOi4GABDOoCHPncaSsun0TnKCj0k1vGFxHTAnmFrA1VTe4d_pKLuR-CSAjkHcrq9mONc8BNpWhP-UpW1aoau3jbY/s1600/pi.webp" width=100%>
+<script>
+function igra_mesana(){
+	function ask(question, correct){
+		var answer=prompt(question);
+		if(answer==correct) alert("Bravo!");
+		else alert("Narobe!");
+	}
+	ask("15+10","25")
+	ask("300+55-6","349")
+	ask("1+1", "2")
+	ask("25:5", "5")
+	ask("2x5", "10")
+	ask("123-123+66x0+9", "9")
+	ask("2+2", "4")
+	ask("4x2", "8")
+	ask("15+57", "72")
+	ask("8x9", "72")
+	ask("90+100", "190")
+	alert("Končal si igro!")
+	alert("Hvala za igranje in lep dan!")
+}
+
+</script>
+</body>
+</html>
